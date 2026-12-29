@@ -16,6 +16,8 @@
 まだまだ成長の途中で、自分の進む方向を探しながら歩いています。
 ここに少しずつ、優しくて小さな成果を積み重ねていけたら嬉しいです( ´ ▽ ` )
 
+[![桜川夢璃の GitHub 統計](https://card.shiina.xyz/card/YumeYuka?theme=shiina&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
+
 </br>
 </br>
 
