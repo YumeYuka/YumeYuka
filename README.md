@@ -20,8 +20,8 @@
 
 <p>
   <a href="https://github.com/YumeYuka"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://kura.typeflu.workers.dev/api?username=YumeYuka&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=e3dce9&amp;text_color=c0b9ca&amp;show_icons=true&amp;icon_color=a391bf&amp;ring_color=a391bf&amp;card_width=420&amp;include_all_commits=true&amp;count_private=true">
-    <img alt="桜川夢璃の GitHub 統計" src="https://kura.typeflu.workers.dev/api?username=YumeYuka&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=393541&amp;text_color=514a5c&amp;show_icons=true&amp;icon_color=76658e&amp;ring_color=76658e&amp;card_width=420&amp;include_all_commits=true&amp;count_private=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://card.shiina.xyz/card/YumeYuka?theme=github_dark&amp;scope=all&amp;affiliations=affiliated&amp;bg_color=transparent&amp;title_color=e3dce9&amp;text_color=c0b9ca&amp;icon_color=a391bf&amp;compact=true&amp;fields=stats&amp;hide_border=true">
+    <img alt="桜川夢璃の GitHub 統計" src="https://card.shiina.xyz/card/YumeYuka?theme=pearl&amp;scope=all&amp;affiliations=affiliated&amp;bg_color=transparent&amp;title_color=393541&amp;text_color=514a5c&amp;icon_color=76658e&amp;compact=true&amp;fields=stats&amp;hide_border=true" width="445">
   </picture></a>
   <a href="https://github.com/YumeYuka?tab=repositories"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://kura.typeflu.workers.dev/api/top-langs?username=YumeYuka&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=e3dce9&amp;text_color=c0b9ca&amp;layout=compact&amp;langs_count=8">
