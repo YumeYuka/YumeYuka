@@ -16,7 +16,17 @@
 まだまだ成長の途中で、自分の進む方向を探しながら歩いています。
 ここに少しずつ、優しくて小さな成果を積み重ねていけたら嬉しいです( ´ ▽ ` )
 
-[![桜川夢璃の GitHub 統計](https://card.shiina.xyz/card/YumeYuka?theme=shiina&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
+**Pearl**
+
+[![桜川夢璃の GitHub 統計、Pearl テーマ](https://card.shiina.xyz/card/YumeYuka?theme=pearl&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
+
+**Sand**
+
+[![桜川夢璃の GitHub 統計、Sand テーマ](https://card.shiina.xyz/card/YumeYuka?theme=sand&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
+
+**Default**
+
+[![桜川夢璃の GitHub 統計、Default テーマ](https://card.shiina.xyz/card/YumeYuka?theme=default&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
 
 </br>
 </br>
