@@ -16,19 +16,11 @@
 まだまだ成長の途中で、自分の進む方向を探しながら歩いています。
 ここに少しずつ、優しくて小さな成果を積み重ねていけたら嬉しいです( ´ ▽ ` )
 
-**Pearl**
-
-[![桜川夢璃の GitHub 統計、Pearl テーマ](https://card.shiina.xyz/card/YumeYuka?theme=pearl&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
-
-**Sand**
-
-[![桜川夢璃の GitHub 統計、Sand テーマ](https://card.shiina.xyz/card/YumeYuka?theme=sand&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
-
-**Default**
-
-[![桜川夢璃の GitHub 統計、Default テーマ](https://card.shiina.xyz/card/YumeYuka?theme=default&scope=all&affiliations=affiliated&lang_count=10)](https://github.com/YumeYuka)
-
-</br>
-</br>
-
 ***忘れたままでも生きてゆける,それでも***
+
+<a href="https://github.com/YumeYuka">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://card.shiina.xyz/card/YumeYuka?theme=github_dark&amp;scope=all&amp;affiliations=affiliated&amp;lang_count=10&amp;bg_color=transparent&amp;title_color=e3dce9&amp;text_color=c0b9ca&amp;icon_color=a391bf&amp;border_color=363141">
+    <img alt="桜川夢璃の GitHub 統計" src="https://card.shiina.xyz/card/YumeYuka?theme=pearl&amp;scope=all&amp;affiliations=affiliated&amp;lang_count=10&amp;bg_color=transparent&amp;title_color=393541&amp;text_color=514a5c&amp;icon_color=76658e&amp;border_color=ded8e6">
+  </picture>
+</a>
