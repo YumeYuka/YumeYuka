@@ -1,70 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="376" height="161" viewBox="0 0 376 161"
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="190" viewBox="0 0 300 190"
      role="img" aria-labelledby="title description"
      font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">
   <title id="title">使用言語</title>
-  <desc id="description">Kotlin 82.15%, C++ 7.58%, Rust 3.87%, TypeScript 2.44%, Astro 1.38%, Python 0.87%, Shell 0.86%, JavaScript 0.84%</desc>
+  <desc id="description">Kotlin 82.21%, C++ 7.59%, Rust 3.88%, TypeScript 2.44%, Astro 1.38%, Shell 0.86%, JavaScript 0.84%, Python 0.80%</desc>
   <defs>
     <radialGradient id="glow" cx="12%" cy="15%" r="65%">
       <stop stop-color="#a391bf" stop-opacity=".08"/>
       <stop offset="100%" stop-color="#a391bf" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="corner" x1="0" y1="0" x2="376" y2="161" gradientUnits="userSpaceOnUse">
+    <linearGradient id="corner" x1="0" y1="0" x2="300" y2="190" gradientUnits="userSpaceOnUse">
       <stop offset="82%" stop-color="#e3dce9" stop-opacity="0"/>
       <stop offset="100%" stop-color="#e3dce9" stop-opacity=".04"/>
     </linearGradient>
-    <clipPath id="bar"><rect x="24" y="42" width="328" height="6" rx="3"/></clipPath>
+    <clipPath id="bar"><rect x="24" y="51" width="252" height="7" rx="3.5"/></clipPath>
   </defs>
-  <rect width="376" height="161" rx="12" fill="url(#glow)"/>
-  <rect width="376" height="161" rx="12" fill="url(#corner)"/>
-  <text x="24" y="28" fill="#e3dce9" font-size="16" font-weight="700">使用言語</text>
+  <rect width="300" height="190" rx="12" fill="url(#glow)"/>
+  <rect width="300" height="190" rx="12" fill="url(#corner)"/>
+  <text x="24" y="34" fill="#e3dce9" font-size="16" font-weight="700">使用言語</text>
   <g clip-path="url(#bar)">
-    <rect x="24.000" y="42" width="269.479" height="6" fill="#a391bf" opacity="1"/>
-    <rect x="293.479" y="42" width="24.865" height="6" fill="#a391bf" opacity="0.78"/>
-    <rect x="318.344" y="42" width="12.695" height="6" fill="#a391bf" opacity="0.64"/>
-    <rect x="331.039" y="42" width="8.004" height="6" fill="#a391bf" opacity="0.53"/>
-    <rect x="339.043" y="42" width="4.527" height="6" fill="#a391bf" opacity="0.45"/>
-    <rect x="343.570" y="42" width="2.854" height="6" fill="#a391bf" opacity="0.38"/>
-    <rect x="346.423" y="42" width="2.821" height="6" fill="#a391bf" opacity="0.32"/>
-    <rect x="349.245" y="42" width="2.755" height="6" fill="#a391bf" opacity="0.27"/>
+    <rect x="24.000" y="51" width="207.169" height="7" fill="#a391bf" opacity="1"/>
+    <rect x="231.169" y="51" width="19.127" height="7" fill="#a391bf" opacity="0.78"/>
+    <rect x="250.296" y="51" width="9.778" height="7" fill="#a391bf" opacity="0.64"/>
+    <rect x="260.074" y="51" width="6.149" height="7" fill="#a391bf" opacity="0.53"/>
+    <rect x="266.222" y="51" width="3.478" height="7" fill="#a391bf" opacity="0.45"/>
+    <rect x="269.700" y="51" width="2.167" height="7" fill="#a391bf" opacity="0.38"/>
+    <rect x="271.867" y="51" width="2.117" height="7" fill="#a391bf" opacity="0.32"/>
+    <rect x="273.984" y="51" width="2.016" height="7" fill="#a391bf" opacity="0.27"/>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="27.5" cy="70" r="3.5" fill="#a391bf" opacity="1"/>
-    <text x="36" y="74">Kotlin</text>
-    <text x="176" y="74" text-anchor="end" font-weight="600">82.15%</text>
+    <circle cx="27.5" cy="82" r="3.5" fill="#a391bf" opacity="1"/>
+    <text x="36" y="86">Kotlin</text>
+    <text x="141" y="86" text-anchor="end" font-weight="600">82.21%</text>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="27.5" cy="89" r="3.5" fill="#a391bf" opacity="0.78"/>
-    <text x="36" y="93">C++</text>
-    <text x="176" y="93" text-anchor="end" font-weight="600">7.58%</text>
+    <circle cx="27.5" cy="103" r="3.5" fill="#a391bf" opacity="0.78"/>
+    <text x="36" y="107">C++</text>
+    <text x="141" y="107" text-anchor="end" font-weight="600">7.59%</text>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="27.5" cy="108" r="3.5" fill="#a391bf" opacity="0.64"/>
-    <text x="36" y="112">Rust</text>
-    <text x="176" y="112" text-anchor="end" font-weight="600">3.87%</text>
+    <circle cx="27.5" cy="124" r="3.5" fill="#a391bf" opacity="0.64"/>
+    <text x="36" y="128">Rust</text>
+    <text x="141" y="128" text-anchor="end" font-weight="600">3.88%</text>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="27.5" cy="127" r="3.5" fill="#a391bf" opacity="0.53"/>
-    <text x="36" y="131">TypeScript</text>
-    <text x="176" y="131" text-anchor="end" font-weight="600">2.44%</text>
+    <circle cx="27.5" cy="145" r="3.5" fill="#a391bf" opacity="0.53"/>
+    <text x="36" y="149">TypeScript</text>
+    <text x="141" y="149" text-anchor="end" font-weight="600">2.44%</text>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="203.5" cy="70" r="3.5" fill="#a391bf" opacity="0.45"/>
-    <text x="212" y="74">Astro</text>
-    <text x="352" y="74" text-anchor="end" font-weight="600">1.38%</text>
+    <circle cx="162.5" cy="82" r="3.5" fill="#a391bf" opacity="0.45"/>
+    <text x="171" y="86">Astro</text>
+    <text x="276" y="86" text-anchor="end" font-weight="600">1.38%</text>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="203.5" cy="89" r="3.5" fill="#a391bf" opacity="0.38"/>
-    <text x="212" y="93">Python</text>
-    <text x="352" y="93" text-anchor="end" font-weight="600">0.87%</text>
+    <circle cx="162.5" cy="103" r="3.5" fill="#a391bf" opacity="0.38"/>
+    <text x="171" y="107">Shell</text>
+    <text x="276" y="107" text-anchor="end" font-weight="600">0.86%</text>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="203.5" cy="108" r="3.5" fill="#a391bf" opacity="0.32"/>
-    <text x="212" y="112">Shell</text>
-    <text x="352" y="112" text-anchor="end" font-weight="600">0.86%</text>
+    <circle cx="162.5" cy="124" r="3.5" fill="#a391bf" opacity="0.32"/>
+    <text x="171" y="128">JavaScript</text>
+    <text x="276" y="128" text-anchor="end" font-weight="600">0.84%</text>
   </g>
   <g fill="#c0b9ca">
-    <circle cx="203.5" cy="127" r="3.5" fill="#a391bf" opacity="0.27"/>
-    <text x="212" y="131">JavaScript</text>
-    <text x="352" y="131" text-anchor="end" font-weight="600">0.84%</text>
+    <circle cx="162.5" cy="145" r="3.5" fill="#a391bf" opacity="0.27"/>
+    <text x="171" y="149">Python</text>
+    <text x="276" y="149" text-anchor="end" font-weight="600">0.80%</text>
   </g>
 </svg>

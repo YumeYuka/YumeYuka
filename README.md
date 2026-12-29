@@ -18,11 +18,11 @@
 
 ***忘れたままでも生きてゆける,それでも***
 
-<p align="center">
+<p>
   <a href="https://github.com/YumeYuka"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://card.shiina.xyz/card/YumeYuka?theme=github_dark&amp;scope=all&amp;affiliations=affiliated&amp;bg_color=transparent&amp;title_color=e3dce9&amp;text_color=c0b9ca&amp;icon_color=a391bf&amp;compact=true&amp;fields=stats&amp;hide_border=true">
-    <img alt="桜川夢璃の GitHub 統計" src="https://card.shiina.xyz/card/YumeYuka?theme=pearl&amp;scope=all&amp;affiliations=affiliated&amp;bg_color=transparent&amp;title_color=393541&amp;text_color=514a5c&amp;icon_color=76658e&amp;compact=true&amp;fields=stats&amp;hide_border=true" width="376"></picture></a>
+    <img alt="桜川夢璃の GitHub 統計" src="https://card.shiina.xyz/card/YumeYuka?theme=pearl&amp;scope=all&amp;affiliations=affiliated&amp;bg_color=transparent&amp;title_color=393541&amp;text_color=514a5c&amp;icon_color=76658e&amp;compact=true&amp;fields=stats&amp;hide_border=true" width="445"></picture></a>
   <a href="https://github.com/YumeYuka?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YumeYuka/YumeYuka/refs/heads/main/img/github-languages-dark.svg?v=2">
-    <img alt="使用言語の割合" src="https://raw.githubusercontent.com/YumeYuka/YumeYuka/refs/heads/main/img/github-languages-light.svg?v=2" width="376"></picture></a>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YumeYuka/YumeYuka/refs/heads/main/img/github-languages-dark.svg">
+    <img alt="使用言語の割合" src="https://raw.githubusercontent.com/YumeYuka/YumeYuka/refs/heads/main/img/github-languages-light.svg" width="300"></picture></a>
 </p>
