@@ -14,8 +14,8 @@ SOURCE = (
 )
 IMAGE_DIR = Path(__file__).resolve().parents[1] / "img"
 PALETTES = {
-    "light": ("#393541", "#514a5c", "#76658e"),
-    "dark": ("#e3dce9", "#c0b9ca", "#a391bf"),
+    "light": ("#ff69b4", "#ea4c89", "#ff69b4"),
+    "dark": ("#ff69b4", "#ea4c89", "#ffb6d5"),
 }
 SHADES = (1, 0.78, 0.64, 0.53, 0.45, 0.38, 0.32, 0.27)
 
@@ -84,18 +84,9 @@ def render_card(languages, palette):
   <title id="title">使用言語</title>
   <desc id="description">{description}</desc>
   <defs>
-    <radialGradient id="glow" cx="12%" cy="15%" r="65%">
-      <stop stop-color="{accent}" stop-opacity=".08"/>
-      <stop offset="100%" stop-color="{accent}" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="corner" x1="0" y1="0" x2="300" y2="190" gradientUnits="userSpaceOnUse">
-      <stop offset="82%" stop-color="{title}" stop-opacity="0"/>
-      <stop offset="100%" stop-color="{title}" stop-opacity=".04"/>
-    </linearGradient>
     <clipPath id="bar"><rect x="24" y="51" width="252" height="7" rx="3.5"/></clipPath>
   </defs>
-  <rect width="300" height="190" rx="12" fill="url(#glow)"/>
-  <rect width="300" height="190" rx="12" fill="url(#corner)"/>
+  <rect x=".5" y=".5" width="299" height="189" rx="4.5" fill="none" stroke="#ff69b4"/>
   <text x="24" y="34" fill="{title}" font-size="16" font-weight="700">使用言語</text>
   <g clip-path="url(#bar)">
 {bar_markup}
