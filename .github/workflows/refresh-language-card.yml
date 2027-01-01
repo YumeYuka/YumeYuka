@@ -1,4 +1,4 @@
-name: Refresh profile cards
+name: Refresh language card
 
 on:
   schedule:
@@ -18,20 +18,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        id: checkout
       - name: Render language cards
         run: python3 scripts/refresh_language_card.py
-      - name: Render GitHub stats
-        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
-        run: python3 scripts/refresh_stats_card.py
       - name: Commit updated cards
-        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         run: |
-          git add -- img/github-languages-light.svg img/github-languages-dark.svg img/github-stats.svg
+          git add -- img/github-languages-light.svg img/github-languages-dark.svg
           if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh GitHub profile cards'
+          git commit -m 'Refresh GitHub language card'
           git push origin HEAD:refs/heads/main
