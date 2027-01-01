@@ -14,10 +14,13 @@ SOURCE = (
 )
 IMAGE_DIR = Path(__file__).resolve().parents[1] / "img"
 PALETTES = {
-    "light": ("#ff69b4", "#ea4c89", "#ff69b4"),
-    "dark": ("#ff69b4", "#ea4c89", "#ffb6d5"),
+    "light": ("#d62116", "#8b2319", (
+        "#e52b1b", "#e87500", "#981d14", "#ffb319", "#454047", "#b6420c", "#83787a", "#532520",
+    )),
+    "dark": ("#ff4932", "#ffd4a3", (
+        "#ff3b23", "#ffad16", "#b92317", "#ffdf5a", "#a7a3ad", "#f56813", "#ebe1d4", "#9f6651",
+    )),
 }
-SHADES = (1, 0.78, 0.64, 0.53, 0.45, 0.38, 0.32, 0.27)
 
 
 def parse_languages(data):
@@ -34,7 +37,7 @@ def parse_languages(data):
         name, percent = match.groups()
         languages.append((name, percent))
 
-    if not languages or len(languages) > len(SHADES):
+    if not languages or len(languages) > 8:
         raise ValueError("Expected one to eight languages from Kura")
     if any(float(percent) > 100 for _, percent in languages):
         raise ValueError("A language percentage exceeds 100")
@@ -44,7 +47,7 @@ def parse_languages(data):
 
 
 def render_card(languages, palette):
-    title, text, accent = palette
+    title, text, colors = palette
     total = sum(float(percent) for _, percent in languages)
     if not 99.9 <= total <= 100.1:
         raise ValueError("Language percentages do not add up to 100")
@@ -54,11 +57,11 @@ def render_card(languages, palette):
     bar_x = 24
     column_size = (len(languages) + 1) // 2
     for index, (name, percent) in enumerate(languages):
-        shade = SHADES[index]
+        accent = colors[index]
         bar_width = 252 * float(percent) / total
         segments.append(
             f'    <rect x="{bar_x:.3f}" y="51" width="{bar_width:.3f}" '
-            f'height="7" fill="{accent}" opacity="{shade}"/>'
+            f'height="7" fill="{accent}"/>'
         )
         bar_x += bar_width
 
@@ -69,7 +72,7 @@ def render_card(languages, palette):
         fit = ' textLength="70" lengthAdjust="spacingAndGlyphs"' if len(name) > 12 else ""
         labels.append(
             f'  <g fill="{text}">\n'
-            f'    <circle cx="{x + 3.5}" cy="{y - 4}" r="3.5" fill="{accent}" opacity="{shade}"/>\n'
+            f'    <circle cx="{x + 3.5}" cy="{y - 4}" r="3.5" fill="{accent}"/>\n'
             f'    <text x="{x + 12}" y="{y}"{fit}>{label}</text>\n'
             f'    <text x="{x + 117}" y="{y}" text-anchor="end" font-weight="600">{percent}%</text>\n'
             f'  </g>'
@@ -86,7 +89,7 @@ def render_card(languages, palette):
   <defs>
     <clipPath id="bar"><rect x="24" y="51" width="252" height="7" rx="3.5"/></clipPath>
   </defs>
-  <rect x=".5" y=".5" width="299" height="189" rx="4.5" fill="none" stroke="#ff69b4"/>
+  <rect x=".5" y=".5" width="299" height="189" rx="4.5" fill="none" stroke="{colors[0]}"/>
   <text x="24" y="34" fill="{title}" font-size="16" font-weight="700">使用言語</text>
   <g clip-path="url(#bar)">
 {bar_markup}
