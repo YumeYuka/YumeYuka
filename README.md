@@ -23,6 +23,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=YumeYuka&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;theme=buefy&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;bg_color=00000000&amp;title_color=ff4932&amp;text_color=ffd4a3&amp;icon_color=ffad16&amp;border_color=ff3b23&amp;ring_color=ff3b23">
     <img alt="桜川夢璃の GitHub 統計" src="https://github-stats-extended.vercel.app/api?username=YumeYuka&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;theme=buefy&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;bg_color=00000000&amp;title_color=d62116&amp;text_color=8b2319&amp;icon_color=e87500&amp;border_color=e52b1b&amp;ring_color=e52b1b" width="59%"></picture></a>
   <a href="https://github.com/YumeYuka?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/github-languages-dark.svg">
-    <img alt="使用言語の割合" src="img/github-languages-light.svg" width="39%"></picture></a>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=YumeYuka&amp;layout=compact&amp;langs_count=8&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;bg_color=00000000&amp;title_color=ff4932&amp;text_color=ffd4a3&amp;border_color=ff3b23">
+    <img alt="使用言語の割合" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YumeYuka&amp;layout=compact&amp;langs_count=8&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;bg_color=00000000&amp;title_color=d62116&amp;text_color=8b2319&amp;border_color=e52b1b" width="39%"></picture></a>
 </p>
